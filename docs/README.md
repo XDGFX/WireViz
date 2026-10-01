@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> **Archived.** This fork only existed to draw one project's wiring looms, and it was frozen at
+> the `hailey-v1` tag while that project moved off it. Those looms are now drawn by
+> **[ferrule](https://github.com/XDGFX/ferrule)**, which reads the same WireViz YAML and lays it
+> out itself, with dark mode and byte-identical output on every machine. For WireViz itself, use
+> [the upstream project](https://github.com/wireviz/WireViz).
+
 # WireViz
 
 
